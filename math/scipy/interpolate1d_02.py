@@ -1,14 +1,15 @@
 # -*- coding: utf-8 -*-
 '''Extrapolation of pile resistances.'''
 
-# import matplotlib.pyplot as plt
-from scipy import interpolate
-
 __author__= "Luis C. Pérez Tato (LCPT)"
 __copyright__= "Copyright 2025, LCPT"
 __license__= "GPL"
 __version__= "3.0"
 __email__= "l.pereztato@ciccp.es"
+
+# import matplotlib.pyplot as plt
+from scipy import interpolate
+
 
 numberOfDiameters= [3, 4, 5, 6, 7, 8, 9]
 qpPileResistance= [4991e3, 5812e3, 6632e3, 7452e3, 7813e3, 7918e3, 7918e3] 
