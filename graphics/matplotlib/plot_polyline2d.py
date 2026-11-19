@@ -2,7 +2,6 @@
 
 # libraries
 import matplotlib.pyplot as plt
-from mpl_toolkits.mplot3d import Axes3D
 
 # create dataset
 x = [1, 1, 0, 2]
