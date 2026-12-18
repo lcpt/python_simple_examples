@@ -11,6 +11,7 @@ plt.plot(x,y)
 #specify axis tick step sizes
 plt.xticks(np.arange(min(x), max(x)+1, 2))
 plt.yticks(np.arange(min(y), max(y)+1, 4))
+plt.grid()
 
 #display line plot
 plt.show()
